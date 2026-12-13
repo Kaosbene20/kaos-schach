@@ -1,16 +1,16 @@
 {
  "name": "2Kaos0",
- "stand": "06.12.2026",
+ "stand": "13.12.2026",
  "level": 3,
  "level_titel": "Läufer",
- "xp": 575,
+ "xp": 600,
  "achievements": 25,
  "achievements_gesamt": 36,
- "rapid": 457,
+ "rapid": 465,
  "bullet": 413,
- "partien": 114,
- "siege": 46,
- "rapid_genauigkeit": 81.7,
- "rapid_patzer_pro_partie": 2.59,
- "uebungsstellungen": 513
+ "partien": 116,
+ "siege": 47,
+ "rapid_genauigkeit": 81.8,
+ "rapid_patzer_pro_partie": 2.64,
+ "uebungsstellungen": 525
 }
